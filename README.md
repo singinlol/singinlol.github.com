@@ -1,2 +1,2 @@
-# singinlol.github.com
-A site for techtokers
+https://quandz24-ui.github.io/OriginOS_web/
+https://elpedr.github.io/oneui7/
